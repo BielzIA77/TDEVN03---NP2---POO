@@ -1,0 +1,19 @@
+*Programação Orientada a Objetos (POO) * 
+4 Pilares : Abstração, Encapsulamento, Herança e Polimorfismo
+
+- Abstração
+A abstração é o princípio da POO que consiste em identificar e representar somente as características e funcionalidades essenciais de um objeto, ignorando detalhes que não são importantes para determinado contexto.
+Na programação, a abstração permite criar modelos simplificados de elementos do mundo real, facilitando a compreensão e o desenvolvimento do sistema.
+
+- Encapsulamento
+O encapsulamento é o princípio da POO que consiste em proteger os dados internos de um objeto, controlando a maneira como outras partes do programa podem acessá-los ou modificá-los.
+A ideia principal é evitar que qualquer parte do sistema altere os dados de um objeto sem respeitar as regras estabelecidas.
+
+- Herança
+A herança é o princípio da POO que permite que uma classe receba atributos e métodos de outra classe.
+A classe que fornece as características é chamada de classe pai, classe base ou superclasse.
+A classe que recebe essas características é chamada de classe filha, classe derivada ou subclasse.
+
+- Polimorfismo
+O polimorfismo é o princípio da POO que permite que diferentes objetos respondam à mesma operação de maneiras diferentes.
+Na programação, isso significa que podemos utilizar um mesmo método ou interface para trabalhar com diferentes objetos, mesmo que cada um tenha seu próprio comportamento.
